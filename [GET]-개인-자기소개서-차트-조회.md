@@ -2,7 +2,7 @@
 
 | Method |         URL          |          Description          |
 | :----: | :------------------: | :---------------------------: |
-|  GET   | /api/v1/user/resumes | 전체 입사지원현황 데이터 차트 |
+|  GET   | /api/v1/user/resumes | 개인의 자기소개서 데이터 차트 |
 
 - `category`에 따라서, 원하는 유형의 데이터의 갯수만 출력이 된다.
 - `publishing `에 따라서, 임시저장 데이터와 출간 데이터를 구별합니다.
@@ -10,19 +10,19 @@
 #### Example
 
 ```JS
-[GET] /api/v1/user/schedules?publishing=true&category=tag
+[GET] /api/v1/user/resumes?publishing=true&category=tag
 ```
 
 - 작성한 자기소개서 데이터에서 유형의 종류별로 가져옵니다.
 
 ```js
-[GET] /api/v1/user/schedules?publishing=true&category=company
+[GET] /api/v1/user/resumes?publishing=true&category=company
 ```
 
 - 작성한 자기소개서 데이터에서 회사의 종류별로 가져옵니다.
 
 ```js
-[GET] /api/v1/user/schedules?publishing=true&category=department
+[GET] /api/v1/user/resumes?publishing=true&category=department
 ```
 
 - 작성한 자기소개서 데이터에서 부서의 종류별로 가져옵니다.
