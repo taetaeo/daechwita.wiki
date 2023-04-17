@@ -6,7 +6,7 @@
 
 #### Example
 
-```json
+```js
 [GET] /api/v1/schedules/p727fE1a1K5daTJvF3b
 ```
 
