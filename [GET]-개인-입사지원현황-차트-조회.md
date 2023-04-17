@@ -2,7 +2,7 @@
 
 | Method |          URL           |          Description          |
 | :----: | :--------------------: | :---------------------------: |
-|  GET   | /api/v1/user/schedules | 전체 입사지원현황 데이터 차트 |
+|  GET   | /api/v1/user/schedules | 개인의 입사지원현황 데이터 차트 |
 
 - `category`에 따라서, 원하는 유형의 데이터의 갯수만 출력이 된다.
 
