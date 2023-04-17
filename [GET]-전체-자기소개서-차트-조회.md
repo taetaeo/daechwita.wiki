@@ -36,9 +36,9 @@
 ```json
 {
     "Content-Type": "application/json",
-    "Authorization": "Barser [토큰]"
 }
 ```
+
 
 ### Response
 
