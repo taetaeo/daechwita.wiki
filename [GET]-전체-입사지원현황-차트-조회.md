@@ -29,9 +29,10 @@
 ```json
 {
     "Content-Type": "application/json",
-    "Authorization": "Barser [토큰]"
 }
 ```
+
+- 전체 데이터의 경우 토큰을 넣지 않습니다.
 
 ### Response
 
