@@ -38,7 +38,7 @@
     "Content-Type": "application/json",
 }
 ```
-
+- 전체 데이터의 경우 token을 넣지 않고 보냅니다.
 
 ### Response
 
